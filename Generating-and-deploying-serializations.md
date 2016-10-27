@@ -25,3 +25,9 @@ Use the makefile:
 ```bash
 make generate-vocab tgt_version=experimental
 ```
+
+## Deploying serializations
+Use the makefile:
+```bash
+make deploy tgt_version=experimental server=test
+
